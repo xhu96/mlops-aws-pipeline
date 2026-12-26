@@ -4,6 +4,7 @@ annotated-types==0.8.0
     # via pydantic
 anyio==4.16.0
     # via
+    #   fastapi
     #   starlette
     #   watchfiles
 boto3==1.45.1
@@ -66,8 +67,6 @@ scikit-learn==1.10.0
     # via churn (pyproject.toml)
 scipy==1.18.1
     # via scikit-learn
-six==1.17.0
-    # via python-dateutil
 starlette==1.10.0
     # via fastapi
 threadpoolctl==3.8.0
@@ -85,6 +84,8 @@ typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
+tzdata==2026.6
+    # via python-dateutil
 urllib3==2.8.1
     # via botocore
 uvicorn==0.58.0
